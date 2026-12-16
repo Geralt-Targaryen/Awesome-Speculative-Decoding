@@ -475,6 +475,12 @@ Reading list on speculative decoding.
 
   > Experiments on: Pythia 6.9B, Mistral 7B | XSum, CNN/DM, GSM8K, MT-Bench, Alpaca, HumanEval, LongBench
 
+- "Spancast: Native Draft Architectures for Speculative Decoding in the Coding Era" [2026-12] [[paper](https://arxiv.org/abs/2612.05048)] [[code](https://github.com/Hoyant-Su/Spancast)]
+
+  > Non-Transformer speculative drafter (Grouped State Channel + Null-Key Attention + Masked Parallel Tree Decoding) operating over plain text with an independent BPE vocabulary.
+  >
+  > Experiments on: 17 target LLMs (3B-32B, 15 families, zero-shot) | 18 coding and editing benchmarks
+
 ## Retrieval-based Speculative Decoding
 
 - "Ouroboros: Generating Longer Drafts Phrase by Phrase for Faster Speculative Decoding" [2024-02] [EMNLP 2024] [[paper](https://arxiv.org/abs/2402.13720)]
